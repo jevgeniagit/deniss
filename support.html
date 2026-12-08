@@ -103,18 +103,19 @@
 (function () {
   // ====== НАСТРОЙКИ: замените шаблонные значения на свои ======
   var CONFIG = {
-    name: "Имя Фамилия",                 // получатель платежа
-    iban: "EE000000000000000000",    // ваш IBAN
-    note: "Поддержка автора",            // пояснение к платежу
+    name: "Tatiana Drobysheva",                 // получатель платежа
+    iban: "EE777700771012789392",    // ваш IBAN
+    note: "Denis's support",            // пояснение к платежу
     showDetails: true,                   // false — скрыть реквизиты под QR-кодом
     amounts: [
       // amount — сумма в евро
       // qr     — путь к картинке QR-кода (EPC) из репозитория
       // link   — ссылка на оплату из приложения банка; "" — кнопка «Открыть в банке» не покажется
-      { amount: 5,  qr: "img/qr/5.png",  link: "" },
-      { amount: 10, qr: "img/qr/10.png", link: "" },
-      { amount: 15, qr: "img/qr/15.png", link: "" },
-      { amount: 20, qr: "img/qr/20.png", link: "" }
+      { amount: 5,  qr: "img/qr/5.png",  link: "https://www.lhv.ee/ru/al/?wgyC0DQe" },
+      { amount: 10, qr: "img/qr/10.png", link: "https://www.lhv.ee/ru/al/?M6s9LN4X" },
+      { amount: 15, qr: "img/qr/15.png", link: "https://www.lhv.ee/ru/al/?L183CST5" },
+      { amount: 20, qr: "img/qr/20.png", link: "https://www.lhv.ee/ru/al/?UIoMLICv" },
+      { amount: 25, qr: "img/qr/25.png", link: "https://www.lhv.ee/ru/al/?cP4y8SJB" }
     ]
   };
   // =============================================================
