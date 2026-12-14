@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Об авторе — Проза жизни</title>
+  <meta name="description" content="Биография писателя Дениса Дробышева.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Marck+Script&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero hero--inner">
+    <nav class="nav" aria-label="Основное меню">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="stories.html">Рассказы</a></li>
+        <li><a href="sro.html">Роман "СРО"</a></li>
+        <li><a href="articles.html">Статьи</a></li>
+        <li><a href="about.html" aria-current="page">Об авторе</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="support.html">Поддержать автора</a></li>
+      </ul>
+      <img
+        class="nav__quill"
+        src="img/quill.svg"
+        alt=""
+        aria-hidden="true"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';"
+      >
+      <svg class="nav__quill" viewBox="0 0 48 48" aria-hidden="true" style="display: none;">
+        <path fill="currentColor" d="M43 4C31 5 20 11 15 22c-2 4-3 8-3 12L6 43l2 1 6-7c4 0 8-1 12-3 11-5 17-16 17-30zM20 30c3-8 9-14 17-18-3 8-9 14-17 18z"/>
+      </svg>
+    </nav>
+  </header>
+
+  <main class="collection">
+    <section class="collection__header" aria-labelledby="about-title">
+      <h1 id="about-title">Об авторе</h1>
+
+      <div class="about-author">
+        <figure class="about-author__portrait">
+          <img src="img/author.jpg" alt="Денис Дробышев">
+        </figure>
+
+        <div class="about-author__text">
+          <p>Денис Дробышев родился в 1982 году в столице Эстонской ССР — Таллинне. С 1997 по 2023 год жил в России. Окончил Академию приборостроения и Литературный институт.</p>
+          <p>Был матросом, охранником, курьером, муниципальным чиновником, пожарным, слесарем-электриком в Московском Метрополитене. В настоящее время работает журналистом-новостником.</p>
+          <p>Публиковался в журналах: «Таллинн», «Наш Современник», «Тверской Бульвар, 25», «Continuum». В качестве литературного критика сотрудничал с НГ-Exlibris и белорусским порталом bookster.by.</p>
+        </div>
+      </div>
+
+      <div class="about-author__awards">
+        <h2>Награды и достижения</h2>
+        <ul>
+          <li>2015 год — роман «СРО» номинирован на премию «Новые горизонты».</li>
+          <li>2021 год — рассказ «Будь ты проклят, Марс» вошел в шорт-лист Конкурса научно-фантастического рассказа памяти Станислава Лема.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__row">
+      <blockquote class="footer__quote">
+        <p>«Проза жизни — в деталях, в людях, в наших маленьких и больших историях…»</p>
+      </blockquote>
+      <a class="btn btn--solid" href="stories.html">
+        <svg viewBox="0 0 32 24" aria-hidden="true">
+          <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"
+                d="M16 5C13 3 8 2.5 2 3v17c6-.5 11 0 14 2 3-2 8-2.5 14-2V3c-6-.5-11 0-14 2zM16 5v17"/>
+        </svg>
+        Читать произведения
+      </a>
+    </div>
+    <p class="footer__note">© 2026 Денис Дробышев. Иллюстрации на сайте созданы с помощью ИИ.</p>
+  </footer>
+</body>
+</html>
